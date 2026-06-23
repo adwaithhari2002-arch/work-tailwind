@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAKESHORE</title>
+    <!-- icon file -->
+     <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS13MXhMkYIGA830aS5ef0hn9cqPixBpE-lzc0sDgGwh4_z2EiwTjw19rQy&s=10">
+    <!-- tailwind css  cdn link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- fontawsome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- <div class="text-4xl font-bold">Salespecks Website Project</div> -->
+
+    <!-- top nav Menu -->
+    <nav id="topnav"
+        class="flex justify-center bg-gradient-to-b from-gray-900 via-gray-800 to-black text-white font-semibold shadow-lg">
+        <!-- top menu -->
+
+        <div class="flex justify-between space-x-7 py-3 px-5 w-[900px]">
+            <!-- logo and  Name -->
+            <div class="flex">
+                <div class="px-4 py-2">
+                  <i class="fa-solid fa-hospital"></i>
+                </div>
+                <span class="px-4 py-2">LAKESHORE HOSPITAL</span>
+            </div>
+
+            <!-- Main Menu -->
+            <div class="flex space-x-7">
+                <a class="px-4 py-2 transition duration-300 hover:text-red-400" href="">Home</a>
+                <a class="px-4 py-2 transition duration-300 hover:text-red-400" href="">Facilities</a>
+                <a class="px-4 py-2 transition duration-300 hover:text-red-400" href="">Doctors</a>
+                <a class="px-4 py-2 transition duration-300 hover:text-red-400" href="">Contact</a>
+            </div>
+
+            <!-- Login -->
+            <div class="px-4 py-2 transition duration-300 hover:text-red-400">Login</div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+
+    <section id="pageBanner" class="bg-white-200 w-full flex justify-center items-end">
+        <!-- Banner Image -->
+        <div style="background-image:url('./images/hospital.jpg');"
+            class="bg-cover size-60 md:size-80 flex-shrink-0">
+
+        </div>
+        <!-- Banner Text and Button -->
+        <div class="my-5 p-3 max-w-2xl">
+            <h1 class="font-bold text-3xl md:text-5xl">Best Treatment Facilities Available </h1>
+            <p class="mt-3 tex-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat mollitia consectetur molestiae. Officiis ullam possimus animi ad laboriosam nemo error? Soluta deleniti necessitatibus laborum quae quos quia provident iste nostrum.</p>
+            <!-- <button class="px-4 py-2 border border-orange-800 rounded-lg w-full m-3 hover:bg-orange-500/30 mt-7 md:mt-14">Explore</button> -->
+            <button class="px-4 py-3 w-full m-3 mt-7 md:mt-14 rounded-lg bg-gradient-to-b from-slate-900 via-blue-900 to-blue-700
+                           text-white font-semibold shadow-lg shadow-blue/30 hover:from-blue hover:via-slate-950 hover:to-blue-800
+                           hover:scale-105 transition-all duration-300">
+                BOOK APPOINTMENTS
+            </button>
+        </div>
+    </section>
+
+    <!-- section Top body Grid card -->
+    <section id="topgridcard"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 md:gap-y-5 justify-items-center m-5">
+
+        <!-- Card 1 -->
+        <div class="p-4 pb-10 border-b md:border-b-0 rounded-t-2xl md:border-r md:border-slate-200">
+            <div class="flex justify-center my-5"></div>
+            <h3 class="text-xl font-semibold text-center my-2">Casality & ICU </h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusantium eos autem facilis accusamus quos quis, velit cum et a temporibus culpa pariatur! Adipisci, aut. Unde, distinctio! Quae tempore illum debitis!</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-4 pb-10 border-b md:border-b-0 rounded-t-2xl md:border-r md:border-slate-200">
+            <div class="flex justify-center my-5"></div>
+            <h3 class="text-xl font-semibold text-center my-2">Ambulance Service</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque repellendus eius, eligendi accusamus reprehenderit eum iste, suscipit voluptatum veritatis, sed laboriosam aut vel enim cum sequi pariatur aperiam ducimus optio?</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-4 pb-10 border-b md:border-b-0 rounded-t-2xl md:border-r md:border-slate-200">
+            <div class="flex justify-center my-5"></div>
+            <h3 class="text-xl font-semibold text-center my-2">Laboratory</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit maxime necessitatibus cupiditate. Ab veritatis quasi, laudantium tempore illo libero repellendus omnis nisi! Debitis dolores ex animi autem amet sunt ea?</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="p-4 pb-10 border-b md:border-b-0 rounded-t-2xl md:border-r md:border-slate-200">
+            <div class="flex justify-center my-5"></div>
+            <h3 class="text-xl font-semibold text-center my-2">Insurance Facilities</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem aliquam deleniti eaque laudantium nemo corrupti vitae id sint atque tenetur, a ab voluptatibus! Esse nesciunt tempora facere explicabo eos inventore.</p>
+        </div>
+
+    </section>
+
+    <!-- Technical section  -->
+    <section id="technology">
+        <div style="background-image: url('./images/hoss.jpg');"
+            class="relative bg-cover h-[550px] bg-fixed bg-repeat-y">
+            <div
+                class="backdrop-blur-md text-blue p-7 h-full w-full md:w-[750px] lg:w-[850px] md:absolute md:top-10 md:right-0">
+
+                <h3 class="font-bold text-2xl my-2">Cure your disese with the facilities and doctors at our hospital</h3>
+                <p class="">Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci exercitationem cupiditate, dignissimos sapiente nam repellat quia voluptatibus vero, sunt cumque quasi ex voluptate reiciendis quam magni fugiat? Dolorum, non tempora?
+                Cum laboriosam cumque voluptas fugiat saepe adipisci non, perferendis aperiam natus error eum possimus repudiandae sunt magnam sapiente nam maiores eos id quibusdam commodi. Repudiandae architecto eum eveniet numquam nihil.</p>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum dolores quibusdam, porro quis atque nesciunt repellendus cumque delectus eaque tempora, assumenda voluptas deleniti voluptatibus ab, eos fugit asperiores. Repellendus, a?
+                    Commodi asperiores magni nemo, a cumque sequi, tenetur illo quas quae voluptate sit eum itaque enim! Quos, voluptatem velit autem rem sit maiores earum ipsum asperiores debitis recusandae, laboriosam repellat.</p>
+                <div class="text-right p-5">
+                    <button class="bg-blue-600 px-5 py-2 rounded">Book Appointment</button>
+                </div>
+
+               
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors  -->
+    <section id="productservice" class="flex flex-col items-center space-y-20">
+        <!-- Title -->
+
+        <h2
+            class="text-3xl md:text-5xl font-bold mt-10 bg-gradient-to-r from-slate-900 via-gray-700 to-gray-500 bg-clip-text text-transparent">
+            Top Doctors </h2>
+
+        <!-- Cards container -->
+        <div
+            class="flex flex-col md:flex-row justify-center items-center my-14 space-y-10 md:space-y-0 md:space-x-5 px-10 md:px-20">
+
+            <!-- card-1 -->
+            <div class="rounded-lg shadow-lg border">
+                <img class="bg-cover h-60 w-full" src="./images/dr.webp" alt="">
+                <div class="p-3">
+                    <h3 class="text-2xl font-semibold">Dr.Ravishankar</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate, atque enim eaque minus deleniti soluta provident temporibus quia. Natus dolorem accusantium minima sint magni? Eum pariatur consectetur impedit illum nihil.</p>
+                    <button class="border border-blue-600 hover:bg-purple-100 bg-white
+                        px-4 py-1 rounded-lg mx-5 my-7">Book Now</button>
+                </div>
+            </div>
+
+
+            <!-- card-2 -->
+            <div class="rounded-lg shadow-lg border">
+                <img class="bg-cover h-60 w-full" src="./images/drrr.jpg" alt="">
+                <div class="p-3">
+                    <h3 class="text-2xl font-semibold">Dr.Harikumar</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus unde debitis dolorum magni reprehenderit ratione a, rerum possimus explicabo eius! Hic nesciunt minima facere officiis molestias reprehenderit animi pariatur suscipit.</p>
+                    <button class="border border-blue-600 hover:bg-purple-100 bg-white
+                        px-4 py-1 rounded-lg mx-5 my-7">Book Now</button>
+                </div>
+            </div>
+
+
+            <!-- card-3 -->
+            <div class="rounded-lg shadow-lg border md:hidden xl:block">
+                <img class="bg-cover h-60 w-full" src="./images/dr.webp" alt="">
+                <div class="p-3">
+                    <h3 class="text-2xl font-semibold">Dr.Prasanth</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque aperiam nihil sed aspernatur harum sunt illum eum fugiat ipsa obcaecati. Voluptates vitae dolores cumque quod rem suscipit placeat et consequuntur.</p>
+                    <button class="border border-blue-600 hover:bg-purple-100 bg-white
+                        px-4 py-1 rounded-lg mx-5 my-7">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+    <!-- footer -->
+<footer class="bg-gradient-to-b from-gray-900 via-gray-800 to-black text-white font-semibold shadow-lg py-6">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+
+        <p class="text-sm text-gray-300">
+            © 2026 Lakeshore Hospital. All rights reserved.
+        </p>
+        
+
+        <div class="flex gap-5 text-xl">
+            <a href="" class="hover:text-blue-500 transition">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+              <a href="" class="hover:text-blue-500 transition">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="" class="hover:text-blue-500 transition">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+          
+        </div>
+
+    </div>
+</footer>
+   
+</body>
+
+</html>
